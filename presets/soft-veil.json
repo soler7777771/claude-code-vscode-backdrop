@@ -1,0 +1,27 @@
+{
+  "name": "soft-veil",
+  "description": "Higher dark mask with subtle 0.6px background softening for bright or high-detail wallpapers.",
+  "mask": {
+    "top": 0.86,
+    "midTop": 0.81,
+    "midBottom": 0.80,
+    "bottom": 0.88,
+    "leftOverlay": 0.24
+  },
+  "lightMask": {
+    "edge": 0.94,
+    "mid": 0.90
+  },
+  "bgBlurPx": 0.6,
+  "bgSaturate": 1.06,
+  "widePosY": "42%",
+  "linkColors": true,
+  "inlineBubbleFgPct": 9,
+  "pinnedBubbleDarkBase": "#181a20",
+  "pinnedBubbleBasePct": 50,
+  "pinnedBubbleFgPct": 12,
+  "codeBlockAlpha": 0.60,
+  "inputDarkBase": "#101216",
+  "inputBasePct": 48,
+  "inputFgPct": 8
+}

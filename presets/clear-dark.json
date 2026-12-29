@@ -1,0 +1,27 @@
+{
+  "name": "clear-dark",
+  "description": "Default crisp zero-haze dark mask with layered smoked glass and semantic link/inline-code colors.",
+  "mask": {
+    "top": 0.82,
+    "midTop": 0.75,
+    "midBottom": 0.74,
+    "bottom": 0.84,
+    "leftOverlay": 0.24
+  },
+  "lightMask": {
+    "edge": 0.92,
+    "mid": 0.88
+  },
+  "bgBlurPx": 0,
+  "bgSaturate": 1.0,
+  "widePosY": "42%",
+  "linkColors": true,
+  "inlineBubbleFgPct": 9,
+  "pinnedBubbleDarkBase": "#181a20",
+  "pinnedBubbleBasePct": 46,
+  "pinnedBubbleFgPct": 13,
+  "codeBlockAlpha": 0.55,
+  "inputDarkBase": "#101216",
+  "inputBasePct": 42,
+  "inputFgPct": 9
+}

@@ -1,0 +1,27 @@
+{
+  "name": "minimal-glass",
+  "description": "Lighter dark scrim to let more of the artwork shine through while keeping chat legible.",
+  "mask": {
+    "top": 0.76,
+    "midTop": 0.68,
+    "midBottom": 0.67,
+    "bottom": 0.78,
+    "leftOverlay": 0.20
+  },
+  "lightMask": {
+    "edge": 0.90,
+    "mid": 0.86
+  },
+  "bgBlurPx": 0,
+  "bgSaturate": 1.04,
+  "widePosY": "42%",
+  "linkColors": true,
+  "inlineBubbleFgPct": 10,
+  "pinnedBubbleDarkBase": "#181a20",
+  "pinnedBubbleBasePct": 42,
+  "pinnedBubbleFgPct": 14,
+  "codeBlockAlpha": 0.50,
+  "inputDarkBase": "#101216",
+  "inputBasePct": 38,
+  "inputFgPct": 10
+}
